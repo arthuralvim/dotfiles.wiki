@@ -8,13 +8,13 @@ These are my dotfiles + basic configuration files. Here I describe how I set my 
 ## Installation
 
 ```bash
-$ curl -L https://raw.github.com/davidsonfellipe/dotfiles/master/install | sh
+$ curl -L https://raw.github.com/arthuralvim/dotfiles/master/install | sh
 ```
 
 or
 
 ```bash
-$ git clone https://github.com/davidsonfellipe/dotfiles.git && cd dotfiles && sh install.sh
+$ git clone https://github.com/arthuralvim/dotfiles.git && cd dotfiles && sh install.sh
 ```
 
 ## Checklist
