@@ -95,8 +95,9 @@ $ git clone https://github.com/arthuralvim/dotfiles.git && cd dotfiles && sh ins
         - [ ] action: "HEX CODE" SEND 0x05 → `⌘→`
 
 - [ ] Configure Sublime Text 3
-	- [ ] Install settings
-	- [ ] Install packages
+	- [ ] Install Package Control
+	- [ ] Install Settings
+	- [ ] Install Packages
 
 - [ ] Dock
     - [ ] Organize icons
