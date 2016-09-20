@@ -30,7 +30,8 @@ $ git clone https://github.com/arthuralvim/dotfiles.git && cd dotfiles && sh ins
 ---
 
 - [ ] OSX:
-    - [ ] Deactivate SIP (System Integrity Protection)
+    - [ ] [Deactivate SIP (System Integrity Protection)](http://totalfinder.binaryage.com/system-integrity-protection)
+     You must boot into the Recovery OS. You do this by restarting your machine, and holding COMMAND + R until the Apple logo appears. Then select Terminal from the Utilities menu. Run ```csrutil enable --without debug```.
 
 - [ ] Trackpad
     - [ ] Tap to click
