@@ -1,11 +1,39 @@
 Welcome to the Arthur's dotfiles wiki!
 
-## Introduction
+# Introduction
 
-These are my dotfiles + basic configuration files. Here I describe how I set my developer environment on my MacBook (or an Ubuntu machine). The steps below were tested on OS X Yosemite and Ubuntu 15.10.
+These are my step by step guide to startup on my Macbook. Here I describe how I set my developer environment on my MacBook (or an Ubuntu machine). The steps below were tested on OS X Yosemite and Ubuntu 15.10.
 
+## Initial Setup
 
-## Installation
+### 1.0 Mac OSX Installation
+...
+
+### 1.1 Save a fresh Mac OSX installed Image
+...
+
+### 1.2 Restore a Mac OSX Image
+...
+
+## 2. Installing Apps
+
+### 2.0 Login to 1Password in order to have access to all passwords.
+...
+
+### 2.1 Login to AppStore
+...
+
+### 2.2 Install XCode
+- [ ] Download and install XCode from Appstore
+- [ ] Accept License
+
+### 2.3 Install Brew
+- [ ] Set permissions for brew related folders:
+    - [ ] sudo chown -R $(whoami):admin /usr/local
+    - [ ] sudo chown -R $(whoami):admin /etc/Caskroom
+
+### 2.4 Install Dotfile
+...
 
 ```bash
 $ curl -L https://raw.github.com/arthuralvim/dotfiles/master/install | sh
@@ -17,17 +45,7 @@ or
 $ git clone https://github.com/arthuralvim/dotfiles.git && cd dotfiles && sh install.sh
 ```
 
-## Checklist
-
-- [ ] Install XCode and accept License
-- [ ] Install Brew
-    - [ ] Set permissions for brew related folders:
-        - [ ] sudo chown -R $(whoami):admin /usr/local
-        - [ ] sudo chown -R $(whoami):admin /etc/Caskroom
-
-- [ ] Install everything: `sh install`
-
----
+## 3. Configuration
 
 - [ ] OSX:
     - [ ] [Deactivate SIP (System Integrity Protection)](http://totalfinder.binaryage.com/system-integrity-protection)
@@ -118,31 +136,7 @@ $ git clone https://github.com/arthuralvim/dotfiles.git && cd dotfiles && sh ins
     - [ ] Chromecast
     - [ ] Google Chrome
     - [ ] Skype
-    - [ ] Slack
+    - [ ] Basecamp
     - [ ] Spotify
     - [ ] Steam
-    - [ ] Telegram
-
-## Tools Installed
-
-> - M: Mac
-> - L: Linux
-
-- Bower __M/L__
-- Brew __M__
-- ElasticSearch __M/L__
-- Git __M/L__
-- Grunt __M/L__
-- Gulp __M/L__
-- MongoDB __M/L__
-- MySQL __M/L__
-- Nginx __M/L__
-- NodeJs __M/L__
-- NPM __M/L__
-- Oh-My-Zsh __M/L__
-- PostgreSQL __M/L__
-- Python __M/L__
-- Redis __M/L__
-- Sublime Text 3 __M/L__
-- ZSH __M/L__
-
+    - [ ] Telegram Desktop
